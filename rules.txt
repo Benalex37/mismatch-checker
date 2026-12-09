@@ -1,0 +1,15 @@
+R1: The invoice must mention the PO number.
+R2: The PO number on the invoice must be the same as on the purchase order.
+R3: The buyer name must be the same on both documents.
+R4: The seller name must be the same on both documents.
+R5: Every item on the invoice must be present on the purchase order.
+R6: Every item on the purchase order must be present on the invoice.
+R7: The invoice quantity must not be more than the ordered quantity.
+R8: The unit price on the invoice must be the same as on the purchase order.
+R9: Each item amount must equal quantity multiplied by unit price.
+R10: The invoice total must equal the sum of all item amounts.
+R11: The invoice total must not be more than the purchase order total.
+R12: The payment terms must be the same on both documents.
+R13: The delivery date must not be later than the delivery-by date.
+R14: The invoice date must not be earlier than the purchase order date.
+R15: The invoice must have an invoice number.

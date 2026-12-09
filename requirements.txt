@@ -1,0 +1,6 @@
+pdfplumber
+google-genai
+python-dotenv
+sentence-transformers
+lancedb
+streamlit
